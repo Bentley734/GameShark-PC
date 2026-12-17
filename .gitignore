@@ -1,0 +1,11 @@
+/build/
+/phone/build/
+/bridge/target/
+/bridge/cargo-home/
+__pycache__/
+/phone/target/
+*.zip
+*.dll
+*.pdb
+*.exe
+*.pyc

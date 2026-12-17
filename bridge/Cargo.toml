@@ -1,0 +1,19 @@
+[package]
+name = "ifruit-gameshark"
+version = "0.2.0"
+edition = "2024"
+rust-version = "1.88"
+publish = false
+
+[lib]
+name = "ifruit_gameshark"
+crate-type = ["cdylib"]
+
+[dependencies]
+menyoo-plugin-sdk = { path = "../../menyoo-dx12/crates/menyoo-plugin-sdk" }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
+
